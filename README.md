@@ -24,11 +24,15 @@
 
 </div>
 
-## 📈 Contribution Activity
+## 🐍 Contribution Activity
 
 <div align="center">
 
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ibrahimsohofi&bg_color=0d1117&color=79ff97&line=79ff97&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph" />
+  <img
+    src="https://raw.githubusercontent.com/ibrahimsohofi/ibrahimsohofi/output/github-snake-dark.svg"
+    alt="GitHub Contribution Snake"
+    width="100%"
+  />
 
 </div>
 
@@ -46,6 +50,7 @@ Hello! Welcome to my GitHub profile. I'm a passionate **Full-Stack Developer**, 
 ## 🛠️ My Tech Stack
 
 ### Frontend
+
 <div align="left">
   <img src="https://github.com/ibrahimsohofi/SVG/blob/main/JavaScript.svg" height="60" alt="JavaScript" />
   <img width="12" />
@@ -61,6 +66,7 @@ Hello! Welcome to my GitHub profile. I'm a passionate **Full-Stack Developer**, 
 </div>
 
 ### Backend
+
 <div align="left">
   <img src="https://github.com/ibrahimsohofi/SVG/blob/main/Nodejs.svg" height="60" alt="Node.js" />
   <img width="12" />
@@ -72,6 +78,7 @@ Hello! Welcome to my GitHub profile. I'm a passionate **Full-Stack Developer**, 
 </div>
 
 ### Databases
+
 <div align="left">
   <img src="https://github.com/ibrahimsohofi/SVG/blob/main/mongodb.svg" height="60" alt="MongoDB" />
   <img width="12" />
@@ -81,33 +88,41 @@ Hello! Welcome to my GitHub profile. I'm a passionate **Full-Stack Developer**, 
 ## 📬 Connect With Me
 
 <div align="left">
+
   <a href="https://www.instagram.com/sohofi.ibrahim/" target="_blank">
     <img src="Instagram.svg" width="50" height="50" alt="Instagram" />
   </a>
   <img width="10" />
+
   <a href="https://www.facebook.com/ibrahimsohofi03" target="_blank">
     <img src="Facebook.svg" width="50" height="50" alt="Facebook" />
   </a>
   <img width="10" />
+
   <a href="https://www.youtube.com/@sohofiibrahim" target="_blank">
     <img src="Youtube.svg" width="50" height="50" alt="YouTube" />
   </a>
   <img width="10" />
+
   <a href="https://twitter.com/Ibrahimsohofi" target="_blank">
     <img src="Twitter.svg" width="50" height="50" alt="Twitter" />
   </a>
   <img width="10" />
+
   <a href="https://t.me/ibrahimsohofi" target="_blank">
     <img src="Telegram.svg" width="50" height="50" alt="Telegram" />
   </a>
   <img width="10" />
+
   <a href="https://www.linkedin.com/in/ibrahimsohofi/" target="_blank">
     <img src="Linkedin.svg" width="50" height="50" alt="LinkedIn" />
   </a>
   <img width="10" />
+
   <a href="https://discord.com/users/927947587099697213" target="_blank">
     <img src="Discord.svg" width="50" height="50" alt="Discord" />
   </a>
+
 </div>
 
 ---
