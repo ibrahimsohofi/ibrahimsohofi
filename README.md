@@ -1,126 +1,195 @@
-<a href="https://github.com/ibrahimsohofi">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&width=435&lines=Code%2C+Build%2C+Repeat;Turning+Ideas+into+Reality;Coffee+%26+Code;Debugging+is+my+Superpower" alt="Typing SVG" />
-</a>
+<!-- ==================== HEADER ==================== -->
+
+<div align="center">
+
+  <a href="https://github.com/ibrahimsohofi">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=79FF97&center=true&vCenter=true&width=600&lines=IBRAHIM+SOHOFI;Full-Stack+Developer;Code.+Build.+Innovate.;Turning+Ideas+Into+Reality." alt="Typing SVG" />
+  </a>
+
+  <p>
+    <strong>FULL-STACK DEVELOPER</strong>
+    <br/>
+    Building modern web applications and turning ideas into reality.
+  </p>
+
+  <p>
+    🇲🇦 Casablanca, Morocco
+  </p>
+
+  <a href="mailto:sohofi.ibrahim@gmail.com">
+    <img src="https://img.shields.io/badge/Contact-79FF97?style=for-the-badge&logo=gmail&logoColor=0D1117" alt="Contact" />
+  </a>
+  <a href="https://github.com/ibrahimsohofi">
+    <img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/ibrahimsohofi/">
+    <img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
+  </a>
+
+</div>
 
 ---
 
-<div align="center">
+<!-- ==================== ABOUT ==================== -->
 
-  <img src="https://github-profile-trophy.vercel.app/?username=ibrahimsohofi&theme=onestar&no-frame=true&no-bg=true&margin-w=4" alt="GitHub Trophies" />
+## 👨‍💻 About Me
 
-</div>
+I'm **Ibrahim**, a Full-Stack Developer passionate about building modern web applications and solving real-world problems through technology.
 
-## 📊 GitHub Analytics
+I enjoy transforming ideas into functional products, designing intuitive interfaces, and developing reliable backend systems.
 
-<div align="center">
+- 💻 Interested in Full-Stack Web Development
+- 🌱 Continuously exploring modern technologies and development tools
+- 🔧 Building practical applications and useful digital solutions
+- 🤝 Open to collaborating on interesting projects
+- ☕ Coffee, creativity, and code!
 
-  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=ibrahimsohofi&show_icons=true&count_private=true&include_all_commits=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub Stats" />
+---
 
-  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ibrahimsohofi&layout=compact&langs_count=8&theme=github_dark&hide_border=true" alt="Top Languages" />
+<!-- ==================== TECH STACK ==================== -->
 
-  <br/>
+## 🛠️ Tech Stack
 
-  <img width="70%" src="https://streak-stats.demolab.com?user=ibrahimsohofi&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
-
-</div>
-
-## 🐍 Contribution Activity
-
-<div align="center">
-
-  <img
-    src="https://raw.githubusercontent.com/ibrahimsohofi/ibrahimsohofi/output/github-snake-dark.svg"
-    alt="GitHub Contribution Snake"
-    width="100%"
-  />
-
-</div>
-
-## 🚀 About Me
-
-Hello! Welcome to my GitHub profile. I'm a passionate **Full-Stack Developer**, constantly learning and building amazing things with code. I love exploring new technologies and turning ideas into reality through programming.
-
-- 🔭 Currently working on improving my full-stack development skills
-- 🌱 Learning advanced **React**, **Node.js**, and **Database Management**
-- 👯 Looking to collaborate on **open-source projects** and **web applications**
-- 💬 Ask me about **JavaScript**, **React**, **PHP**, and web development
-- 📫 Contact: **sohofi.ibrahim@gmail.com**
-- ⚡ Fun fact: I love turning coffee into code! ☕
-
-## 🛠️ My Tech Stack
-
-### Frontend
+### Frontend Development
 
 <div align="left">
-  <img src="https://github.com/ibrahimsohofi/SVG/blob/main/JavaScript.svg" height="60" alt="JavaScript" />
+
+  <img src="https://github.com/ibrahimsohofi/SVG/blob/main/JavaScript.svg" height="55" alt="JavaScript" />
   <img width="12" />
-  <img src="https://github.com/ibrahimsohofi/SVG/blob/main/React.svg" height="60" alt="React" />
+  <img src="https://github.com/ibrahimsohofi/SVG/blob/main/React.svg" height="55" alt="React" />
   <img width="12" />
-  <img src="https://github.com/ibrahimsohofi/SVG/blob/main/tailwindCSS.svg" height="60" alt="Tailwind CSS" />
+  <img src="https://github.com/ibrahimsohofi/SVG/blob/main/tailwindCSS.svg" height="55" alt="Tailwind CSS" />
   <img width="12" />
-  <img src="https://github.com/ibrahimsohofi/SVG/blob/main/HTML5.svg" height="60" alt="HTML5" />
+  <img src="https://github.com/ibrahimsohofi/SVG/blob/main/HTML5.svg" height="55" alt="HTML5" />
   <img width="12" />
-  <img src="https://github.com/ibrahimsohofi/SVG/blob/main/CSS3.svg" height="60" alt="CSS3" />
+  <img src="https://github.com/ibrahimsohofi/SVG/blob/main/CSS3.svg" height="55" alt="CSS3" />
   <img width="12" />
-  <img src="https://github.com/ibrahimsohofi/SVG/blob/main/Bootstrap.svg" height="60" alt="Bootstrap" />
+  <img src="https://github.com/ibrahimsohofi/SVG/blob/main/Bootstrap.svg" height="55" alt="Bootstrap" />
+
 </div>
 
-### Backend
+### Backend Development
 
 <div align="left">
-  <img src="https://github.com/ibrahimsohofi/SVG/blob/main/Nodejs.svg" height="60" alt="Node.js" />
+
+  <img src="https://github.com/ibrahimsohofi/SVG/blob/main/Nodejs.svg" height="55" alt="Node.js" />
   <img width="12" />
-  <img src="https://github.com/ibrahimsohofi/SVG/blob/main/Laravel.svg" height="60" alt="Laravel" />
+  <img src="https://github.com/ibrahimsohofi/SVG/blob/main/Express.svg" height="55" alt="Express.js" />
   <img width="12" />
-  <img src="https://github.com/ibrahimsohofi/SVG/blob/main/Express.svg" height="60" alt="Express.js" />
+  <img src="https://github.com/ibrahimsohofi/SVG/blob/main/PHP.svg" height="55" alt="PHP" />
   <img width="12" />
-  <img src="https://github.com/ibrahimsohofi/SVG/blob/main/PHP.svg" height="60" alt="PHP" />
+  <img src="https://github.com/ibrahimsohofi/SVG/blob/main/Laravel.svg" height="55" alt="Laravel" />
+
 </div>
 
 ### Databases
 
 <div align="left">
-  <img src="https://github.com/ibrahimsohofi/SVG/blob/main/mongodb.svg" height="60" alt="MongoDB" />
-  <img width="12" />
-  <img src="https://github.com/ibrahimsohofi/SVG/blob/main/mysql.svg" height="80" alt="MySQL" />
+
+  <img src="https://github.com/ibrahimsohofi/SVG/blob/main/mysql.svg" height="65" alt="MySQL" />
+  <img width="15" />
+  <img src="https://github.com/ibrahimsohofi/SVG/blob/main/mongodb.svg" height="55" alt="MongoDB" />
+
 </div>
 
-## 📬 Connect With Me
+---
 
-<div align="left">
+<!-- ==================== FEATURED PROJECTS ==================== -->
+
+## 🚀 Featured Projects
+
+<div align="center">
+
+  <a href="https://github.com/ibrahimsohofi/manager">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=ibrahimsohofi&repo=manager&theme=github_dark&hide_border=true&bg_color=0D1117" alt="Manager Project" />
+  </a>
+
+</div>
+
+### 🏪 Sohofi Brico — Inventory Management
+
+A business management project focused on products, categories, inventory, and sales for a hardware and building-supplies store.
+
+**Technologies:** React · Node.js · Express · MySQL
+
+### 🎬 VidNet — Media Downloader
+
+A media utility project exploring video processing, downloading workflows, and media management.
+
+**Technologies:** React · Tailwind CSS · Node.js · Express · FFmpeg
+
+### 🧰 Developer Tools — Personal Projects
+
+A collection of programming experiments and utilities designed to simplify everyday development workflows.
+
+**Technologies:** JavaScript · React · Python · Node.js
+
+> Project descriptions are summaries of the projects I'm developing and exploring. Individual repository links can be added as the projects become public.
+
+---
+
+<!-- ==================== GITHUB STATISTICS ==================== -->
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ibrahimsohofi&show_icons=true&count_private=true&include_all_commits=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=79FF97&icon_color=79FF97" alt="GitHub Statistics" />
+
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ibrahimsohofi&layout=compact&langs_count=8&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=79FF97" alt="Top Languages" />
+
+  <br/><br/>
+
+  <img width="70%" src="https://streak-stats.demolab.com?user=ibrahimsohofi&theme=github-dark-blue&hide_border=true&background=0D1117&ring=79FF97&fire=79FF97&currStreakLabel=79FF97" alt="GitHub Streak" />
+
+</div>
+
+---
+
+<!-- ==================== CONTRIBUTION SNAKE ==================== -->
+
+## 🐍 Contribution Activity
+
+<div align="center">
+
+  <img src="https://raw.githubusercontent.com/ibrahimsohofi/ibrahimsohofi/output/github-snake-dark.svg" width="100%" alt="GitHub Contribution Snake" />
+
+</div>
+
+---
+
+<!-- ==================== CONNECT ==================== -->
+
+## 📬 Let's Connect
+
+<div align="center">
 
   <a href="https://www.instagram.com/sohofi.ibrahim/" target="_blank">
-    <img src="Instagram.svg" width="50" height="50" alt="Instagram" />
+    <img src="Instagram.svg" width="45" height="45" alt="Instagram" />
   </a>
-  <img width="10" />
-
+  &nbsp;
   <a href="https://www.facebook.com/ibrahimsohofi03" target="_blank">
-    <img src="Facebook.svg" width="50" height="50" alt="Facebook" />
+    <img src="Facebook.svg" width="45" height="45" alt="Facebook" />
   </a>
-  <img width="10" />
-
+  &nbsp;
   <a href="https://www.youtube.com/@sohofiibrahim" target="_blank">
-    <img src="Youtube.svg" width="50" height="50" alt="YouTube" />
+    <img src="Youtube.svg" width="45" height="45" alt="YouTube" />
   </a>
-  <img width="10" />
-
+  &nbsp;
   <a href="https://twitter.com/Ibrahimsohofi" target="_blank">
-    <img src="Twitter.svg" width="50" height="50" alt="Twitter" />
+    <img src="Twitter.svg" width="45" height="45" alt="Twitter" />
   </a>
-  <img width="10" />
-
+  &nbsp;
   <a href="https://t.me/ibrahimsohofi" target="_blank">
-    <img src="Telegram.svg" width="50" height="50" alt="Telegram" />
+    <img src="Telegram.svg" width="45" height="45" alt="Telegram" />
   </a>
-  <img width="10" />
-
+  &nbsp;
   <a href="https://www.linkedin.com/in/ibrahimsohofi/" target="_blank">
-    <img src="Linkedin.svg" width="50" height="50" alt="LinkedIn" />
+    <img src="Linkedin.svg" width="45" height="45" alt="LinkedIn" />
   </a>
-  <img width="10" />
-
+  &nbsp;
   <a href="https://discord.com/users/927947587099697213" target="_blank">
-    <img src="Discord.svg" width="50" height="50" alt="Discord" />
+    <img src="Discord.svg" width="45" height="45" alt="Discord" />
   </a>
 
 </div>
@@ -128,5 +197,14 @@ Hello! Welcome to my GitHub profile. I'm a passionate **Full-Stack Developer**, 
 ---
 
 <div align="center">
-  <i>Code. Build. Learn. Repeat. 🚀</i>
+
+  <h3>💚 Thanks for visiting my profile!</h3>
+
+  <i>Code. Build. Learn. Repeat.</i>
+
+  <br/><br/>
+
+  <img src="https://komarev.com/ghpvc/?username=ibrahimsohofi&style=flat-square&color=79FF97&label=PROFILE+VIEWS" alt="Profile Views" />
+
 </div>
+
